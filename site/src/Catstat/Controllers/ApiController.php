@@ -39,7 +39,6 @@ class ApiController {
 	}
 	
 	public function put_user_file(Request $req, Response $resp, array $args): Response {
-		// TODO: Add signature verification
 		$filename = $args['name'];
 		$username = str_replace('.txt', '', $filename);
 		if (!DataUtils::is_valid_user_file_name($filename)) {

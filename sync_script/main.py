@@ -9,7 +9,6 @@ from watchdog.events import FileSystemEvent, FileSystemEventHandler
 from watchdog.observers import Observer
 from dotenv import load_dotenv
 
-# TODO: Add an example .env
 load_dotenv()
 SYNC_DIR = os.getenv('SYNC_DIR')
 SERVER_ADDRESS = os.getenv('SERVER_ADDRESS')
