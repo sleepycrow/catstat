@@ -1,0 +1,11 @@
+{
+  "size": 256,
+  "layers": {
+    "body": 15,
+    "eyes": 15,
+    "fur": 10,
+    "mouth": 10,
+    "accessory": 20
+  }
+}
+

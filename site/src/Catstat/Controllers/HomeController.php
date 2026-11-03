@@ -5,6 +5,7 @@ use Psr\Http\Message\ResponseInterface as Response;
 use Psr\Http\Message\ServerRequestInterface as Request;
 use Slim\Views\Twig;
 use Catstat\Utils\DataUtils;
+use Catstat\Utils\CatGenerator;
 
 class HomeController {
 	private static string $error_page = "error.html.twig";
@@ -23,18 +24,21 @@ class HomeController {
 		$file_path = DataUtils::get_path_for_user($username);
 		if (!DataUtils::is_valid_user_name($username) || !file_exists($file_path)) {
 			$resp->withStatus(404);
-			return $view->render($resp, HomeController::$error_page, [ 'msg' => ('Not found!')]);
+			return $view->render($resp, HomeController::$error_page, [ 'msg' => 'Not found!' ]);
 		}
 
 		$file = fopen($file_path, "r");
 		if (!$file) {
 			$resp->withStatus(500);
-			return $view->render($resp, HomeController::$error_page, [ 'msg' => ('Read error!')]);
+			return $view->render($resp, HomeController::$error_page, [ 'msg' => 'Read error!' ]);
 		}
 
 		$all_cats = [];
 		while (($cat = fgets($file)) !== false) {
-			array_push($all_cats, $cat);
+			array_push($all_cats, [
+				'name' => $cat,
+				'sprites' => CatGenerator::generate($cat),
+			]);
 		}
 		fclose($file);
 

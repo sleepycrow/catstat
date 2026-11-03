@@ -20,3 +20,8 @@ The client side requires Python and [uv](https://docs.astral.sh/uv/).
 1. `cd sync_script`
 2. copy `.env.example` to `.env` and set values accordingly
 3. `uv run main.py` to install packages and run
+
+## Sprite Licensing
+
+The current cat sprites are by [David Revoy](https://framagit.org/Deevad/cat-avatar-generator),
+under the CC-By 4.0 license. (Though we are working on our own sprites!!)
