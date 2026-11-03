@@ -9,7 +9,7 @@
 	</form>
 
 	<h2>Leaderboard</h2>
-	<ol>
+	<ol class="leaderboard">
 		{% for item in leaderboard %}
 			<li>
 				<a href="{{ url_for('lookup') }}?user={{ item.user }}">{{ item.user }}</a>

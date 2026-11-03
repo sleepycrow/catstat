@@ -44,11 +44,31 @@ h1, h2, h3, h4, h5, h6 {
 	text-decoration: none;
 }
 
+.site-header h1 .kebab {
+	font-size: 1rem;
+	font-weight: normal;
+}
+
+.site-header h1 .test-notice {
+	font-size: .8rem;
+	font-weight: normal;
+	font-style: italic;
+	opacity: .8;
+	color: red;
+}
+
 .site-footer {
 	margin-top: 2rem;
 	font-size: .8rem;
 	text-align: center;
 	color: #666;
+}
+
+.stamps img {
+	width: 99px;
+	height: 57px;
+	object-fit: contain;
+	object-position: center;
 }
 
 input {
@@ -89,6 +109,13 @@ button:hover {
 
 .home-form button {
 	width: 3rem;
+}
+
+.leaderboard li:nth-child(1),
+.leaderboard li:nth-child(2),
+.leaderboard li:nth-child(3) {
+	font-size: 1.25rem;
+	font-weight: bold;
 }
 
 .user-stats {
