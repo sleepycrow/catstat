@@ -30,6 +30,10 @@ h1, h2, h3, h4, h5, h6 {
 	text-align: center;
 }
 
+img {
+	width: 100%;
+}
+
 .site-header,
 .site-footer {
 	text-align: center;

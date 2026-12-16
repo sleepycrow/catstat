@@ -25,9 +25,13 @@ class CatGenerator {
 		'gravellands' => [ 's_bg_gravellands', -10 ],
 		'piss' => [ 's_bg_piss', -10 ],
 		'polish' => [ 's_bg_zabka', -10 ],
+		'courtroom' => [ 's_bg_courtroom', -10 ],
 		'expie' => [ 's_fg_expie', 10 ],
 		'banban' => [ 's_fg_banban', 10 ],
 		'agafeet' => [ 's_accessory_agafeet', 11 ],
+		'teddy' => [ 's_fg_teddy', 10 ],
+		'orion' => [ 's_fg_orion', 10 ],
+		'sahur' => [ 's_fg_sahur', 10 ],
 	];
 	
 	private static array $SPRITE_RULES = [
@@ -39,6 +43,9 @@ class CatGenerator {
 		*/
 		's_fg_expie' => [ 'layer_conflicts' => [ 'body', 'fur', 'eyes', 'mouth' ] ],
 		's_fg_banban' => [ 'layer_conflicts' => [ 'body', 'fur', 'eyes', 'mouth' ] ],
+		's_fg_teddy' => [ 'layer_conflicts' => [ 'body', 'fur', 'eyes', 'mouth' ] ],
+		's_fg_orion' => [ 'layer_conflicts' => [ 'body', 'fur', 'eyes', 'mouth' ] ],
+		's_fg_sahur' => [ 'layer_conflicts' => [ 'body', 'fur', 'eyes', 'mouth' ] ],
 	];
 
 	public static function generate(string $cat_name): array {
